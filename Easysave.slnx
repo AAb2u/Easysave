@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EasyLogs/EasyLogs.csproj" />
+  <Project Path="Easysave.consol/Easysave.consol.csproj" />
+  <!-- <Project Path="Easysave.interface/Easysave.interface.csproj" /> -->
+  <Project Path="Easysave/Easysave.csproj" />
+</Solution>
