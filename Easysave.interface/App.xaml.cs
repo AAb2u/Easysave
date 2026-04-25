@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 
-namespace Easysave.@interface
+namespace Easysave.Interface
 {
     /// <summary>
     /// Logique d'interaction pour App.xaml
