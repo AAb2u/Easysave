@@ -3,11 +3,6 @@
 Outil de sauvegarde de fichiers multiplateforme avec interface console et GUI, supportant les sauvegardes complètes et différentielles.
 
 ## **Fonctionnalités principales**
-- ✅ Sauvegardes complètes et différentielles
-- ✅ Interface console (CLI) et graphique (WPF)
-- ✅ Support multilingue (Français & Anglais)
-- ✅ Logging détaillé des opérations
-- ✅ Arguments CLI pour automatisation
 
 ## **Technologies**
 - **.NET 10.0**
